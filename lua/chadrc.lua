@@ -6,12 +6,15 @@
 local M = {}
 
 M.base46 = {
-	theme = "onedark",
+	theme = "monokai-ryan-dark",
+  -- transparency = true,
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },
 	-- 	["@comment"] = { italic = true },
 	-- },
+  NormalFloat = { bg = "NONE" },
+  FloatBorder = { bg = "NONE" },
 }
 
 -- M.nvdash = { load_on_startup = true }
