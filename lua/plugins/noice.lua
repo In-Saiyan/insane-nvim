@@ -26,6 +26,9 @@ return {
     },
     config = function()
       require("noice").setup({
+        cmdline = {
+          view = "cmdline",
+        },
         lsp = {
           -- Disable noice's signature help handling entirely to prevent focus stealing
           signature = {
