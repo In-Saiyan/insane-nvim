@@ -1,7 +1,8 @@
 return {
   {
-    "chikko80/error-lens.nvim",
+    "v1nh1shungry/error-lens.nvim",
     event = "BufRead",
+    event = "VeryLazy",
     dependencies = {
         "nvim-telescope/telescope.nvim"
     },
