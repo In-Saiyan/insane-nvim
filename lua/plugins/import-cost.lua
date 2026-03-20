@@ -1,6 +1,6 @@
 return {
   "barrett-ruth/import-cost.nvim",
-  -- Lazy-load the plugin only when opening web-related files
+  lazy = false,
   ft = {
     "javascript",
     "javascriptreact",
