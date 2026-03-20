@@ -6,7 +6,7 @@ local function handle_leetcode_problem(task)
   local parsed_code = task.parsedCode or ""
   local tests = task.tests or {}
 
-  local dir = cwd .. "/LeetCode"
+  local dir = cwd .. ""
   vim.fn.mkdir(dir, "p")
   local filepath = dir .. "/" .. problem_name .. ".cpp"
   local content = "// URL: " .. url .. "\n" .. parsed_code
