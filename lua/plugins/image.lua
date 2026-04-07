@@ -2,7 +2,7 @@ return {
   "3rd/image.nvim",
   lazy = false,
   opts = {
-    backend = "kitty",
+    backend = "ghostty",
     integrations = {
       markdown = {
         enabled = true,

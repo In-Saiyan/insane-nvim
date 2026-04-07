@@ -4,7 +4,8 @@ return {
   event = { "BufReadPre", "BufNewFile" },
   init = function()
     -- Set the "shiny" blue color (Hex: #61AFEF fits OneDark/NvChad)
-    vim.api.nvim_set_hl(0, "MiniIndentscopeSymbol", { fg = "#61AFEF" })
+    -- vim.api.nvim_set_hl(0, "MiniIndentscopeSymbol", { fg = "#61AFEF" })
+    vim.api.nvim_set_hl(0, "MiniIndentscopeSymbol", { fg = "#45A0FF" })
   end,
   opts = {
     -- The symbol for the border
